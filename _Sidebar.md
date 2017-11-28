@@ -1,2 +1,3 @@
 Getting Started
-- [Creating An Application](CreatingAnApplication)
+- [Creating an Application](CreatingAnApplication)
+- [Starting an Application](StartingAnApplication)
