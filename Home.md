@@ -2,5 +2,5 @@ Welcome to the react-native wiki!
 
 Getting Started
 
-- [Creating an Application](CreatingAnApplication)
-- [Starting an Application](StartingAnApplication)
+- [Creating an Application](Creating-An-Application)
+- [Starting an Application](Starting-An-Application)
