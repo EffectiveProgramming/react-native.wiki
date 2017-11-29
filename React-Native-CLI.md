@@ -12,6 +12,6 @@ $ react-native init ProjectName
 $ react-native run-ios
 ```
 
-````
+```
 $ react-native run-android
 ```
