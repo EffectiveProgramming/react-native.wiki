@@ -1,3 +1,3 @@
 Getting Started
-- [Creating an Application](Creating-An-Application)
-- [Starting an Application](Starting-An-Application)
+- [Create React Native App](Create-React-Native-App)
+- [React Native CLI](React-Native-CLI)
