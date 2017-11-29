@@ -1,3 +1,5 @@
+### Creation
+
 ```
 $ react-native init ProjectName
 ```
@@ -6,7 +8,7 @@ $ react-native init ProjectName
 - can include custom written native components
 - cannot be converted to Expo only application
 
-#### Running
+### Running
 
 ```
 $ react-native run-ios
