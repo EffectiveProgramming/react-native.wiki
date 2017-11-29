@@ -10,7 +10,10 @@ $ react-native init ProjectName
 
 ### Run the Application
 
-```
-$ react-native run-ios
-$ react-native run-android
-```
+`$ react-native run-ios`
+- (Mac only, requires Xcode)
+- Starts the development server and loads your app in an iOS simulator.
+
+`$ react-native run-android`
+- (Requires Android build tools)
+- Starts the development server and loads your app on a connected Android device or emulator.
