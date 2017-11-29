@@ -8,7 +8,7 @@ $ react-native init ProjectName
 
 #### Running
 
-````
+```
 $ react-native run-ios
 ```
 
