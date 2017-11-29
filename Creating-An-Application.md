@@ -3,7 +3,7 @@ There are 2 main ways to create the project workspace
 - create-react-native-app ...
 - react-native init ...
 
-### Create React Native App
+# CREATE REACT NATIVE APP
 
 ```
 $ create-react-native-app ProjectName
@@ -13,7 +13,7 @@ $ create-react-native-app ProjectName
 - ideal for wholly javascript applications that won't have to integrate custom written native components
 - can be converted to a standard React Native application
 
-### React Native CLI
+### REACT NATIVE CLI
 
 ```
 $ react-native init ProjectName
