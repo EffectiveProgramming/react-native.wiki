@@ -12,6 +12,8 @@ $ react-native init ProjectName
 $ react-native run-ios
 ```
 
+Run the application in the iOS Simulator
+
 ```
 $ react-native run-android
 ```
