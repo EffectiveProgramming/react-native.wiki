@@ -1,19 +1,3 @@
-There are 2 main ways to create the project workspace
-
-- create-react-native-app ...
-- react-native init ...
-
-
-# React Native CLI
-
-```
-$ react-native init ProjectName
-```
-
-- requires iOS and Android tooling
-- can include custom written native components
-- cannot be converted to Expo only application
-
 # Create React Native App
 
 ```
