@@ -1,4 +1,4 @@
-## Create The Application
+## Create the Application
 
 ```
 $ create-react-native-app ProjectName
@@ -8,7 +8,7 @@ $ create-react-native-app ProjectName
 - ideal for wholly javascript applications that won't have to integrate custom written native components
 - can be converted to a standard React Native application
 
-## Run The Application 
+## Run the Application 
 
 `$ npm start`
 - Starts the development server so you can open your app in the Expo app on your phone.
