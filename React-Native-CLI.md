@@ -8,7 +8,7 @@ $ react-native init ProjectName
 - can include custom written native components
 - cannot be converted to Expo only application
 
-### Run the Application
+## Run the Application
 
 `$ react-native run-ios`
 - (Mac only, requires Xcode)
